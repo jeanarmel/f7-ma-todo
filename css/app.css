@@ -29,9 +29,28 @@
     padding-bottom: 16px;
 }
 
+/* Réduit l'espace entre le champ de saisie et le bouton */
+.page-content > .list:first-child {
+    margin-bottom: 10px;
+}
+
+.page-content > .list:first-child + .block {
+    margin-top: 4px;
+}
+
 /* Titre de la navbar en gras */
 .navbar .title.title-bold {
     font-weight: 700;
+}
+
+/* Bouton supprimer — hover teal foncé */
+.btn-suppr {
+    color: #10b6a8;
+    transition: color 0.2s;
+}
+
+.btn-suppr:hover {
+    color: #0d8e83;
 }
 
 /* SÉANCE 3 : ajouter ici le style de la tâche cochée (texte barré) */

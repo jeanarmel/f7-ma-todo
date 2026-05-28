@@ -32,61 +32,35 @@
                     </div>
 
                     <div class="page-content">
+                        <!-- Saisie d'une taches, champ + button  -->
                         <div class="list">
                             <ul>
-                                <li class="item-content">
-                                    <div class="item-media">
-                                        <label class="checkbox">
-                                            <input type="checkbox" />
-                                            <i class="icon-checkbox"></i>
-                                        </label>
-                                    </div>
+                                <li class="item-content item-input">
                                     <div class="item-inner">
-                                        <div class="item-title">
-                                            Module F7 - Session 1
-                                        </div>
-                                    </div>
-                                </li>
-                                <li class="item-content">
-                                    <div class="item-media">
-                                        <label class="checkbox">
-                                            <input type="checkbox" />
-                                            <i class="icon-checkbox"></i>
-                                        </label>
-                                    </div>
-                                    <div class="item-inner">
-                                        <div class="item-title">
-                                            Module F7 - Session 2
-                                        </div>
-                                    </div>
-                                </li>
-                                <li class="item-content">
-                                    <div class="item-media">
-                                        <label class="checkbox">
-                                            <input type="checkbox" />
-                                            <i class="icon-checkbox"></i>
-                                        </label>
-                                    </div>
-                                    <div class="item-inner">
-                                        <div class="item-title">
-                                            Module F7 - Session 3
-                                        </div>
-                                    </div>
-                                </li>
-                                <li class="item-content">
-                                    <div class="item-media">
-                                        <label class="checkbox">
-                                            <input type="checkbox" />
-                                            <i class="icon-checkbox"></i>
-                                        </label>
-                                    </div>
-                                    <div class="item-inner">
-                                        <div class="item-title">
-                                            Module F7 - Wrap up
+                                        <div class="item-input-wrap">
+                                            <input
+                                                type="text"
+                                                id="saisie-tache"
+                                                placeholder="Nouvelle tâche…"
+                                            />
                                         </div>
                                     </div>
                                 </li>
                             </ul>
+                        </div>
+                        <div class="block">
+                            <a
+                                href="#"
+                                class="button button-fill"
+                                id="btn-ajouter"
+                            >
+                                Ajouter
+                            </a>
+                        </div>
+
+                        <!-- Liste des taches, remplie a partir du tableau tache dans le JS  -->
+                        <div class="list">
+                            <ul class="liste-taches"></ul>
                         </div>
 
                         <!-- =====================================================
