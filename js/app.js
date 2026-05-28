@@ -77,7 +77,6 @@ function ajouterTache() {
 
 function supprimerTache(id) {
     taches = taches.filter(function (t) { return t.id !== parseInt(id, 10); });
-
     afficherTaches();
 }
 
@@ -86,7 +85,7 @@ $$(document).on('click', '#btn-ajouter', function () {
 });
 
 // Ajout en appuyant sur Entrée
-$$(document).on('keypress', '#champ-tache', function (e) {
+$$(document).on('keypress', '#saisie-tache', function (e) {
     if (e.keyCode === 13) {
         e.preventDefault();
 

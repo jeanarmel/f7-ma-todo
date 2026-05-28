@@ -45,12 +45,12 @@
 
 /* Bouton supprimer — hover teal foncé */
 .btn-suppr {
-    color: #10b6a8;
+    color: #fc1758;
     transition: color 0.2s;
 }
 
 .btn-suppr:hover {
-    color: #0d8e83;
+    color: #a70f3a;
 }
 
 /* SÉANCE 3 : ajouter ici le style de la tâche cochée (texte barré) */
