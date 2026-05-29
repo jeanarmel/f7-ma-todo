@@ -21,59 +21,12 @@
     </head>
     <body>
         <div id="app">
-            <div class="view view-main view-init safe-areas">
-                <div class="page">
-                    <!-- Barre de navigation (haut) -->
-                    <div class="navbar">
-                        <div class="navbar-bg"></div>
-                        <div class="navbar-inner">
-                            <div class="title title-bold">My ToDo App</div>
-                        </div>
-                    </div>
-
-                    <div class="page-content">
-                        <!-- Saisie d'une taches, champ + button  -->
-                        <div class="list">
-                            <ul>
-                                <li class="item-content item-input">
-                                    <div class="item-inner">
-                                        <div class="item-input-wrap">
-                                            <input
-                                                type="text"
-                                                id="saisie-tache"
-                                                placeholder="Nouvelle tâche…"
-                                            />
-                                        </div>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="block">
-                            <a
-                                href="#"
-                                class="button button-fill"
-                                id="btn-ajouter"
-                            >
-                                Ajouter
-                            </a>
-                        </div>
-
-                        <!-- Liste des taches, remplie a partir du tableau tache dans le JS  -->
-                        <div class="list">
-                            <ul class="liste-taches"></ul>
-                        </div>
-
-                        <!-- =====================================================
-                        SÉANCE 3 : cocher/décocher, compteur, filtres,
-                            puis sauvegarde avec localStorage.
-                        ===================================================== -->
-                    </div>
-                </div>
-            </div>
+            <div class="view view-main view-init safe-areas" data-url="/"></div>
         </div>
 
         <!-- Framework7 (JS) -->
         <script src="lib/framework7-bundle.min.js"></script>
+        <script src="js/routes.js"></script>
         <script src="js/app.js"></script>
     </body>
 </html>

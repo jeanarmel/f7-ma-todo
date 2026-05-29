@@ -43,6 +43,18 @@
     font-weight: 700;
 }
 
+/* Tabbar labels : blanc, gras uniquement pour l'onglet actif */
+.tabbar .tabbar-label {
+    color: #fff;
+    font-weight: 200;
+}
+.tabbar .tab-link-active .tabbar-label {
+    font-weight: 600;
+}
+.tabbar .tab-link-active {
+    border-top: 2px solid rgb(0, 109, 109);
+}
+
 /* Bouton supprimer — hover teal foncé */
 .btn-suppr {
     color: #fc1758;

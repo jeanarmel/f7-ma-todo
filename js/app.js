@@ -9,7 +9,10 @@ var app = new Framework7({
     el: '#app',
     name: 'MaToDo',
     theme: 'auto',
+    routes: routes,
 });
+
+var mainView = app.views.create('.view-main', { url: '/' });
 
 // ============================================================
 //  SÉANCE 2 — déclarer le tableau des tâches, puis :
@@ -100,7 +103,9 @@ $$(document).on('click', '.btn-suppr', function (e) {
     supprimerTache(id);
 });
 
-afficherTaches(); // premier appel de la fonction
+$$(document).on('page:init', '.page[data-name="taches"]', function () {
+    afficherTaches(); // premier appel de la fonction
+});
 
 
 
